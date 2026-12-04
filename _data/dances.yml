@@ -19,6 +19,9 @@
 # skip_show_as_next is optional. It is for special events that
 #   we don't want to appear highlighted on the main page as
 #   the next event
+# skip_calendar is optional. It is for dances that we don't
+#   want to appear in the generated ics file or in people's
+#   calendars
 
 #- date: ""
 #  start_time: "TBD"
@@ -41,6 +44,7 @@
 #    en: ""
 #    fr: ""
 #  skip_show_as_next: true
+#  skip_calendar: true
 
 - date: "2024-08-24"
   start_time: "13:30"
@@ -133,6 +137,7 @@
   location:
     en: " "
     fr: " "
+  skip_calendar: true
 
 - date: "2025-01-11"
   start_time: "15:00"
@@ -682,11 +687,12 @@
   band: "Michael Ayles, Émile Hooper, & Pierre Minn"
   caller: "Grace Hendrickson-Jones"
   special:
-    en: "Special event: Free Contra dance at Bibliothèque Langelier"
-    fr: "Événement spécial: Contredanse gratuite à la bibliothèque Langelier"
+    en: "CANCELLED: Contra dance at Bibliothèque Langelier"
+    fr: "ANNULÉ: Contredanse à la bibliothèque Langelier"
   text:
-    en: "This dance will be called in French"
-    fr: "Cette danse sera callée en français"
+    en: "Unfortunately this dance has been cancelled due to the strike of the Syndicat des professionnelles et professionnels municipaux de Montréal"
+    fr: "Malheureusement, cette danse a été annulé en raison de la grève du Syndicat des professionnelles et professionnels municipaux de Montréal"
+  skip_calendar: true
 
 - date: "2026-12-19"
   start_time: "18:30"

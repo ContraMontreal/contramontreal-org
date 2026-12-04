@@ -24,6 +24,7 @@ METHOD:PUBLISH
 {% assign current_date = 'today' | date: '%Y-%m-%d' %}
 {% for dance in site.data.dances %}
 {% if dance.date and dance.date >= current_date and dance.start_time and dance.end_time %}
+{% if dance.skip_calendar %}{% continue %}{% endif %}
 
 {% comment %}
     If there is more than one event on the same day, we need to ensure that the
